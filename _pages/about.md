@@ -2,7 +2,7 @@
 permalink: /
 nav_title: About
 nav_order: 1
-excerpt: "Quan Zhou, Ph.D. candidate in Operations Management, McGill University"
+excerpt: "Quan Zhou is an Assistant Professor at the National University of Singapore. He studies supply chain and revenue management in online retail."
 seo:
   type: Person
 redirect_from:
@@ -10,16 +10,11 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Quan, a final-year Ph.D. student in Operations Management at Desautels Faculty of Management, McGill University, under the supervision of [Prof. Mehmet Gumus](https://www.mcgill.ca/desautels/mehmet-gumus){:target="_blank"} and [Prof. Sentao Miao](https://sites.google.com/umich.edu/sentaomiao/home){:target="_blank"}. I received my M.Eng from Memorial University of Newfoundland and my B.S. in Ocean Engineering from Shanghai Jiao Tong University. Before joining the Ph.D. program at McGill, I worked as an engineer and programmer for Memorial University and a startup for six years.
+Hi! I'm Quan, an Assistant Professor in the [Department](https://cde.nus.edu.sg/isem/staff/zhou-quan/){:target="_blank" rel="noopener"} of Industrial Systems Engineering and Management at the National University of Singapore (NUS).
 
-I am passionate about addressing operational challenges arising from the adoption of emerging technologies, with a focus on optimization, algorithm design, and empirical analysis. I pursue two interconnected streams. The first stream focuses on improving complex supply chain operations for small and medium-sized e-commerce businesses, and the second stream focuses on enhancing platform services in domains such as ride-hailing and fresh food e-commerce.
+My research focuses on supply chain and revenue management in online retail. I develop optimization algorithms to help retailers decide which delivery options to offer each customer and how to assign orders to carriers. I also study how shipping policies shape shopping decisions. Beyond retail, I'm interested in ride-hailing matching problems and operations in crowdfunding platforms.
 
-__I'm joining the Department of Industrial Systems Engineering & Management (ISEM) at National University of Singapore (NUS) as an Assistant Professor in Fall 2026.__
+I earned my Ph.D. in Operations Management from McGill University's Desautels Faculty of Management, where my advisors were [Prof. Mehmet Gümüş](https://www.mcgill.ca/desautels/mehmet-gumus){:target="_blank" rel="noopener"} and [Prof. Sentao Miao](https://sites.google.com/umich.edu/sentaomiao/home){:target="_blank" rel="noopener"}. I hold an M.Eng. from Memorial University of Newfoundland and a bachelor's degree from Shanghai Jiao Tong University. Before starting my Ph.D., I spent six years as an engineer and programmer, first at Memorial and then at a startup.
 
-<!--
-## Nonacademic professional activities
 
-* Co-founder, Seastel Marine System (Canada) Inc., 2017-2020
-* Research and Project Engineer, Memorial University of Newfoundland, 2014-2017 -->
-
-[CV]({{ site.author.cv }}){:target="_blank" rel="noopener"}
+_Contact: quan.zhou3 AT nus DOT edu DOT sg_{:.contact}

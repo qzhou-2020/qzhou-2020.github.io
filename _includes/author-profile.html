@@ -1,5 +1,5 @@
 {% assign author = site.author %}
-{% assign icons = '/assets/icons.svg' | relative_url %}
+{% assign icons = '/assets/icons.svg' | relative_url | append: '?v=2' %}
 <aside class="profile" aria-label="Author">
   <img src="{{ author.avatar | relative_url }}" alt="{{ author.name | escape }}" width="175" height="175">
   <div>
@@ -9,9 +9,10 @@
   <button type="button" id="follow" aria-expanded="false" aria-controls="contacts" hidden>Follow</button>
   <ul id="contacts">
     <li><svg aria-hidden="true"><use href="{{ icons }}#map-marker"/></svg> {{ author.location | escape }}</li>
-    <li><a href="mailto:{{ author.email }}"><svg aria-hidden="true"><use href="{{ icons }}#envelope"/></svg> Email</a></li>
     <li><a href="{{ author.github }}"><svg aria-hidden="true"><use href="{{ icons }}#github"/></svg> GitHub</a></li>
     <li><a href="{{ author.googlescholar | escape }}"><svg aria-hidden="true"><use href="{{ icons }}#graduation-cap"/></svg> Google Scholar</a></li>
+    <li><a href="{{ author.ssrn | escape }}"><svg aria-hidden="true"><use href="{{ icons }}#open-book"/></svg> SSRN</a></li>
+    <li><a href="{{ author.cv | escape }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="{{ icons }}#file-text"/></svg> CV</a></li>
   </ul>
 </aside>
 <script>

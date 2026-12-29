@@ -1,4 +1,4 @@
-title: "quan.zhou.2020 AT gmail DOT com"
+title: "quan.zhou3 AT nus DOT edu DOT sg"
 description: "Quan Zhou's personal academic website."
 url: https://qzhou-2020.github.io
 baseurl: ""
@@ -11,11 +11,11 @@ author:
   name: &name Quan Zhou
   avatar: /images/bio.png
   bio: Learner, programmer, engineer, runner, cyclist, snowboarder
-  location: Montreal, CA
-  email: quan.zhou.2020@gmail.com
+  location: Singapore
   github: &github https://github.com/qzhou-2020
   googlescholar: &scholar "https://scholar.google.ca/citations?user=325mrEIAAAAJ&hl=en"
-  cv: "https://www.dropbox.com/scl/fi/6lsgdauuh82qiuywwg0cd/CV.pdf?rlkey=iokq5uf156it1a5x8d4eh440e&raw=1"
+  ssrn: "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4846879"
+  cv: "https://www.dropbox.com/scl/fi/4r745zqk6adaq7vvl3fuu/CV.pdf?rlkey=gg90bjmpg38eidpqb71yp8r1p&raw=1"
 
 social:
   name: *name

@@ -44,15 +44,18 @@ nav a:hover {
 main { min-width: 0; overflow-wrap: anywhere; }
 main a { color: #52adc8; }
 main p { margin: 0 0 1.3em; }
+.about .contact { font-size: .8em; }
 h1 { margin: 0 0 .5em; font-size: 1.563em; line-height: 1; }
 h2 { margin: 2em 0 .5em; font-size: 1.25em; line-height: 1.2; }
 
 .citation { margin: 1em 0 0; }
 .notes { margin: 0; }
 .notes li { margin-bottom: .1em; }
-.teaching { margin-top: 2.5em; padding-left: 1.5em; }
-.teaching > li { margin-bottom: .5em; }
-.teaching ul { margin-top: .25em; padding-left: 1.5em; list-style: circle; }
+
+.teaching h3 { margin: 1em 0 .25em; font: inherit; }
+.teaching ul { margin: 0; padding-left: 1.5em; }
+.teaching > ul > li + li { margin-top: .35em; }
+.teaching li span { white-space: nowrap; }
 
 /* On small screens the contacts stay visible if JavaScript is disabled. */
 .profile {

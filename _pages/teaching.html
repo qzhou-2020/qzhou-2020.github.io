@@ -4,15 +4,33 @@ permalink: /teaching/
 nav_order: 3
 ---
 
-<ul class="teaching">
-  {% for entry in site.data.teaching %}
-    <li>
-      <strong>{{ entry.role | escape }}</strong>, {{ entry.institution | escape }}
+{% assign institutions = site.data.teaching | group_by: "institution" %}
+{% for institution in institutions %}
+  <section class="teaching">
+    <h2>{{ institution.name | escape }}</h2>
+    {% assign roles = institution.items | group_by: "role" %}
+    {% for role in roles %}
+      <h3>{{ role.name | escape }}</h3>
+      {% assign offerings = "" | split: "" %}
+      {% for entry in role.items %}
+        {% assign offerings = offerings | concat: entry.courses %}
+      {% endfor %}
+      {% assign courses = offerings | group_by: "name" %}
       <ul>
-        {% for course in entry.courses %}
-          <li>{{ course.name | escape }}{% if course.level %}, {{ course.level | escape }}{% endif %}, {{ course.term | escape }}{% if course.rating %}: <strong>{{ course.rating | escape }}</strong>{% endif %}</li>
+        {% for course in courses %}
+          <li>
+            {{ course.name | escape }}
+            <ul>
+              {% for offering in course.items %}
+                <li>
+                  {{ offering.term | escape }}{% if offering.level %} ({{ offering.level | escape }}){% endif %}
+                  {% if offering.rating %}<span>· Evaluation <strong>{{ offering.rating | escape }}</strong></span>{% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          </li>
         {% endfor %}
       </ul>
-    </li>
-  {% endfor %}
-</ul>
+    {% endfor %}
+  </section>
+{% endfor %}
