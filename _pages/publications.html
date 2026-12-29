@@ -1,0 +1,17 @@
+---
+title: Research
+permalink: /publications/
+nav_order: 2
+---
+
+{% assign papers = site.data.papers | sort: "date" | reverse %}
+{% assign published = papers | where: "status", "Published" %}
+{% assign reviewing = papers | where: "status", "Under Review" %}
+{% assign working = papers | where: "status", "Working" %}
+{% assign selected = reviewing | concat: working %}
+
+<h2>Publications</h2>
+{% include papers.html papers=published %}
+
+<h2>Selected Working Papers</h2>
+{% include papers.html papers=selected %}

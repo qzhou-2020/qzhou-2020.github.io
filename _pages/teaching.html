@@ -1,18 +1,18 @@
 ---
-layout: archive
-title: "Teaching"
+title: Teaching
 permalink: /teaching/
-author_profile: true
+nav_order: 3
 ---
 
-<ul style="margin-top: 2.5em; padding-left: 1.5em;">
-{% for entry in site.data.teaching %}
-<li style="margin-bottom: 0.5em;"><strong>{{ entry.role }}</strong>, {{ entry.institution }}
-<ul style="margin-top: 0.25em; padding-left: 1.5em; list-style-type: circle;">
-{% for course in entry.courses %}
-<li style="margin: 0; padding: 0;">{{ course.name }}{% if course.level %}, {{ course.level }}{% endif %}, {{ course.term }}{% if course.rating %}: <strong>{{ course.rating }}</strong>{% endif %}</li>
-{% endfor %}
-</ul>
-</li>
-{% endfor %}
+<ul class="teaching">
+  {% for entry in site.data.teaching %}
+    <li>
+      <strong>{{ entry.role | escape }}</strong>, {{ entry.institution | escape }}
+      <ul>
+        {% for course in entry.courses %}
+          <li>{{ course.name | escape }}{% if course.level %}, {{ course.level | escape }}{% endif %}, {{ course.term | escape }}{% if course.rating %}: <strong>{{ course.rating | escape }}</strong>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
 </ul>

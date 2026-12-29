@@ -1,0 +1,14 @@
+{% capture author %}<strong>{{ site.author.name | escape }}</strong>{% endcapture %}
+{% for paper in include.papers %}
+  <p class="citation">
+    {{ forloop.index }}. {{ paper.citation | default: paper.title | escape | replace: site.author.name, author }}
+    {% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">[DOI]</a>{% endif %}
+  </p>
+  {% if paper.excerpt %}
+    <ul class="notes">
+      {% for note in paper.excerpt %}
+        <li>{{ note | escape }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endfor %}

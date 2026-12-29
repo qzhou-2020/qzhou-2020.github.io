@@ -1,0 +1,22 @@
+services:
+  site:
+    image: ghcr.io/actions/jekyll-build-pages:v1.0.13
+    platform: linux/amd64
+    working_dir: /site
+    environment:
+      BUNDLE_GEMFILE: /Gemfile
+      JEKYLL_ENV: preview
+    configs: [preview.yml]
+    entrypoint: [bundle, exec, jekyll]
+    command: >-
+      serve --config _config.yml,/preview.yml --host 0.0.0.0
+      --destination /tmp/_site --force_polling --livereload
+    volumes:
+      - .:/site:ro
+    ports:
+      - "127.0.0.1:4000:4000"
+      - "127.0.0.1:35729:35729"
+
+configs:
+  preview.yml:
+    content: "url: http://localhost:4000"

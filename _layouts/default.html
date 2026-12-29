@@ -1,39 +1,36 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 | default: "en" }}">
+<html lang="{{ site.lang }}">
   <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-    
-    <!-- Insert the SEO tag here -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     {% seo %}
-
-    <meta name="google-site-verification" content="Qp7oa1iv69fVq3fQOh2swlodv8Cvz8nyI9H-plYXHpM" />
-
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-
   </head>
-
   <body>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        {% assign links = site.pages | where_exp: "item", "item.nav_order" | sort: "nav_order" %}
+        {% for item in links %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.nav_title | default: item.title | escape }}</a>
+        {% endfor %}
+      </nav>
+    </header>
 
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
+    <div class="wrap layout">
+      {% include author-profile.html %}
+      <main{% if page.url == "/" %} class="about"{% endif %}>
+        {% if page.title %}<h1>{{ page.title | escape }}</h1>{% endif %}
+        {{ content }}
+      </main>
     </div>
 
-    {% include scripts.html %}
-
+    <footer>
+      <div class="wrap">
+        &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}.
+        Powered by <a href="https://jekyllrb.com/">Jekyll</a> &amp;
+        <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>,
+        a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.
+      </div>
+    </footer>
   </body>
 </html>
